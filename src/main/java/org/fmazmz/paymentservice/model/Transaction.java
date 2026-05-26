@@ -29,7 +29,7 @@ public class Transaction {
     private User receiver;
 
     @Column(precision = 19, scale = 4)
-    private BigDecimal balance;
+    private BigDecimal amount;
 
     @Enumerated(EnumType.STRING)
     private TransactionStatus status;
